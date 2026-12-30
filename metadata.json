@@ -1,0 +1,6 @@
+{
+  "name": "LifeMate",
+  "description": "簡約清新的大學生生活管理網頁，陪你輕鬆決定今天吃什麼與養成好習慣。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

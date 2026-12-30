@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fbf9f2;
+  --color-cream-soft: #f5f2e8;
+  --color-surface: #fffefa;
+  --color-sage: #5c7a58;
+  --color-sage-hover: #4d6949;
+  --color-sage-active: #425b3f;
+  --color-sage-soft: #edf2ea;
+  --color-sage-muted: #d8e2d3;
+  --color-eucalyptus-soft: #e8f0ec;
+  --color-eucalyptus-ink: #466659;
+  --color-ink: #2f3a2e;
+  --color-ink-muted: #5a6658;
+  --font-brand: "Nunito", "Noto Sans TC", sans-serif;
+  --font-sans: "Noto Sans TC", "Nunito", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-cream);
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(164, 189, 156, 0.14) 0%, transparent 42%),
+      radial-gradient(circle at 88% 88%, rgba(182, 201, 186, 0.16) 0%, transparent 44%);
+    background-attachment: fixed;
+    color: var(--color-ink);
+  }
+}
+
+@utility card-soft-shadow {
+  box-shadow:
+    0 14px 34px -16px rgba(72, 96, 68, 0.16),
+    0 4px 12px -4px rgba(72, 96, 68, 0.06);
+}
+
+@utility card-soft-shadow-hover {
+  box-shadow:
+    0 20px 42px -18px rgba(72, 96, 68, 0.22),
+    0 6px 16px -4px rgba(72, 96, 68, 0.09);
+}
+
+@utility btn-soft-shadow {
+  box-shadow: 0 8px 18px -10px rgba(72, 96, 68, 0.45);
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: page-enter 190ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-page-enter {
+    animation: none;
+  }
+}
